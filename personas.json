@@ -1,0 +1,33 @@
+{"Personas" : "Mi familia",
+"Lista" : 
+[{
+    "Nombre" : "Matias",
+    "númerof" : 18,
+    "trabajo" : false,
+    "nacimiento" : "2007-09-22"
+},
+{
+    "Nombre" : "Marcos",
+    "númerof" : 48,
+    "trabajo" : true,
+    "nacimiento" : "1977-05-31"
+},
+{
+    "Nombre" : "Romina",
+    "númerof" : 43,
+    "trabajo" : false,
+    "nacimiento" : "1982-07-13"
+},
+{
+    "Nombre" : "Franco",
+    "númerof" : 12,
+    "trabajo" : false,
+    "nacimiento" : "2012-12-03"
+},
+{
+    "Nombre" : "Alejandro",
+    "númerof" : 48,
+    "trabajo" : true,
+    "nacimiento" : "1977-05-31"
+}]
+}
